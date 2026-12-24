@@ -1,0 +1,30 @@
+* {
+    font-family: sans-serif;
+    margin:0;
+    font-size: 1em;
+    padding-top: 1px;
+}
+
+hr {
+    padding:0;
+}
+
+.outline-box {
+    border: solid black;
+    padding: .25em; 
+    width: 400px
+}
+
+.left-align { /* duhhhh duhhh */
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+
+}
+
+.all-rows { /* the basic setup for each element with a row */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
